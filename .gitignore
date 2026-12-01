@@ -1,0 +1,40 @@
+# Proprietary Bloomberg data, transcripts, outputs, model weights, and paper graphics (local only)
+data/
+Data/
+
+# Local historical archives & exploratory directories (kept locally, excluded from main)
+Analysis/
+CurrentMethod/
+OldAttempts/
+Organized_Research_Workflow/
+CorpusNumbers.xlsx
+
+# Secrets & credentials (NEVER commit)
+.env
+.env.*
+kaggle.json
+*kaggle_key*
+*secret*
+*token*
+*.pem
+
+# Data & binary artifacts (defense in depth)
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.jsonl
+*.zip
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.parquet
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+~$*
